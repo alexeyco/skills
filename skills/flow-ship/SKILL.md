@@ -1,12 +1,13 @@
 ---
 name: flow-ship
-description: Use when the user asks to push a checked run and open its PR.
+description: Use when the user asks to push a checked run and open its PR. Trigger on "ship/push/open a PR" for a completed, checked run.
 ---
 
 # Ship a run
 
 Push and open the PR. Commits already exist — flow-execute made them per
-task. Always main session. Never force.
+task. Always main session. Never force — a forced push rewrites shared
+history irreversibly.
 
 ## Gates
 

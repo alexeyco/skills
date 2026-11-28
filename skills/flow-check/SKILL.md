@@ -1,6 +1,6 @@
 ---
 name: flow-check
-description: Use when an executed plan needs its checks run before shipping.
+description: Use when an executed plan needs its checks run before shipping. Trigger on "run the checks" after execution.
 ---
 
 # Check a plan
@@ -15,10 +15,10 @@ check green or red in `./.plan.md`. Any red → stop and report; do not ship.
 
 ## Umbrella
 
-Each repo's agent already ran its checks during execute. Read the raw
-output (`herdr agent read`) and mark each check in the plan. Re-run only
-the failures yourself (`git -C <repo>`). Any red after re-run → stop and
-report.
+Requires herdr (`test "${HERDR_ENV:-}" = 1`); if unset, stop. Each repo's
+agent already ran its checks during execute. Read the raw output
+(`herdr agent read`) and mark each check in the plan. Re-run only the
+failures yourself (`git -C <repo>`). Any red after re-run → stop and report.
 
 ## Return
 

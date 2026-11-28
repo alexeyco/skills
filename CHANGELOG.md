@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.3.0
+
+### Changed
+
+- Umbrella execution handles two shapes: a root repo with gitignored
+  sub-repos, or a set of sibling repos. The repo the orchestrator session
+  lives in executes in the main session; every other repo gets one herdr
+  agent. Run workspaces are labeled `<run-id>/<repo>` to group them in the
+  sidebar.
+- `flow-grill` adds a filled plan example; skill descriptions carry explicit
+  trigger phrases.
+
+### Fixed
+
+- Restored the `HERDR_ENV=1` gate for umbrella execute and check.
+- `doc-architecture` references are one level deep: c4 pointers live only in
+  SKILL.md's diagram map.
+- Hard gates carry a one-line rationale; session terminology unified to
+  "main session".
+
 ## 0.2.0
 
 ### Changed

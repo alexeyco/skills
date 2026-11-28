@@ -2,7 +2,7 @@
 
 **Output file:** `docs/architecture/07-deployment-view.md`
 **Diagrams:** `docs/architecture/diagrams/deployment-<env>.md`, one per
-environment → `c4/deployment.md`.
+environment. Diagram guide: SKILL.md diagram map.
 
 Purpose: where the containers actually run — nodes, instances, ports,
 networks — per environment.

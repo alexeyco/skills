@@ -1,8 +1,8 @@
 # 3. Context & Scope
 
 **Output file:** `docs/architecture/03-context-and-scope.md`
-**Diagram:** `docs/architecture/diagrams/context.md` → see `c4/context.md`;
-for multi-system portfolios also `diagrams/landscape.md` → `c4/landscape.md`.
+**Diagram:** `docs/architecture/diagrams/context.md`; for multi-system
+portfolios also `diagrams/landscape.md`. Diagram guides: SKILL.md diagram map.
 
 Purpose: the system as a black box with every boundary — who talks to it,
 over what protocol, with what data.

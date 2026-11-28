@@ -1,6 +1,6 @@
 ---
 name: doc-architecture
-description: Use when the user wants to create or update an arc42 architecture document with C4 diagrams.
+description: Use when the user wants to create or update an arc42 architecture document with C4 diagrams. Trigger on requests for architecture docs, arc42, or C4 diagrams.
 ---
 
 # Write an architecture document (arc42 + C4)

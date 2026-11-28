@@ -1,6 +1,6 @@
 ---
 name: doc-runbook
-description: Use when the user wants to create or update a service runbook (configuration, launch, operations) from its code.
+description: Use when the user wants to create or update a service runbook (configuration, launch, operations) from its code. Trigger on requests for a runbook, ops doc, or on-call guide.
 ---
 
 # Write a service runbook

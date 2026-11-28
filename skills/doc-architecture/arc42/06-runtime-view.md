@@ -2,7 +2,7 @@
 
 **Output file:** `docs/architecture/06-runtime-view.md`
 **Diagrams:** `docs/architecture/diagrams/dynamic-<scenario>.md`, one per
-scenario → `c4/dynamic.md`.
+scenario. Diagram guide: SKILL.md diagram map.
 
 Purpose: how building blocks interact at runtime for the scenarios that
 matter — timing, state, failure behaviour.

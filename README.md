@@ -39,11 +39,13 @@ flowchart TD
     check --> ship[flow-ship<br/>push and open PR]
 ```
 
-A normal repo runs the whole pipeline in the main session. An umbrella runs
-grill, check, and ship in the main session but spawns one herdr agent per repo
-for execute — each agent does its tasks, checks, and commits, and the
-orchestrator verifies the raw output and ships centrally. Multi-agent work is
-used only where it pays: umbrella execution and background research in grill.
+A normal repo runs the whole pipeline in the main session. An umbrella — a
+root repo with gitignored sub-repos, or a set of sibling repos — runs grill,
+check, and ship in the main session; the repo the session lives in executes
+locally, and every other repo gets one herdr agent for execute (tasks, checks,
+commits). The orchestrator verifies the raw output and ships centrally.
+Multi-agent work is used only where it pays: umbrella execution and background
+research in grill.
 
 ## Install
 
