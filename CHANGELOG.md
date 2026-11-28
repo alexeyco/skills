@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1
+
+### Changed
+
+- Dropped the per-task commit hash from the `flow-ship` PR summary template;
+  bullets are now `<id>: <title>`.
+
 ## 0.3.0
 
 ### Changed
