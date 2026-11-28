@@ -11,6 +11,8 @@
   sidebar.
 - `flow-grill` adds a filled plan example; skill descriptions carry explicit
   trigger phrases.
+- `flow-ship` opens a PR/MR on any forge: GitHub (`gh`), GitLab (`glab`), with
+  a web-URL fallback for Bitbucket, Gitea, and self-hosted remotes.
 
 ### Fixed
 
