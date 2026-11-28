@@ -12,8 +12,11 @@ never invent tasks here. The plan file is `./.plan.md`.
 ## Gates
 
 - Run `test "${HERDR_ENV:-}" = 1`. If it fails, say you are outside herdr and stop.
-- The plan must carry `Status: approved` (set by flow-grill). A raw draft →
-  refuse and point to flow-grill.
+- The plan must carry `Status: approved`. The stamp comes from flow-grill,
+  or from the orchestrator (task/crosstask) when the user approved skipping
+  the interview — see task's minimal-plan rule. Never from you yourself,
+  and never from a user edit that skips both. A raw draft → refuse and
+  point to flow-grill.
 - `herdr --skill` is the authority for exact agent/pane flags; the installed
   binary wins over memory. Read identifiers only from JSON responses, never
   from sidebar order.
