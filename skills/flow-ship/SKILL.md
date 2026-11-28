@@ -52,7 +52,7 @@ fallback. The PR body template and slop pass apply regardless of forge.
 
 ## PR body template
 
-    - <what changed and why — plain bullets, one per task: `<id>: <title> — <commit>`>
+    - <what changed and why — plain bullets, one per task: `<id>: <title>`>
 
     ## Evidence
     - [x] `<check command>` — <result>
