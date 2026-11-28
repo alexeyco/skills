@@ -2,8 +2,8 @@
 
 **Output file:** `docs/architecture/05-building-block-view.md`
 **Diagrams:** `docs/architecture/diagrams/container.md` (level 2, mandatory);
-`diagrams/component-<container>.md` (level 3, optional) → `c4/container.md`,
-`c4/component.md`.
+`diagrams/component-<container>.md` (level 3, optional). Diagram guides:
+SKILL.md diagram map.
 
 Purpose: the white-box decomposition — what the system consists of and how
 the pieces talk.

@@ -1,12 +1,13 @@
 ---
 name: flow-ship
-description: Use when the user asks to push a checked run and open its PR.
+description: Use when the user asks to push a checked run and open its PR or MR. Trigger on "ship/push/open a PR or MR" for a completed, checked run.
 ---
 
 # Ship a run
 
-Push and open the PR. Commits already exist — flow-execute made them per
-task. Always main session. Never force.
+Push and open the pull/merge request (PR/MR). Commits already exist —
+flow-execute made them per task. Always main session. Never force — a forced
+push rewrites shared history irreversibly.
 
 ## Gates
 
@@ -31,7 +32,23 @@ task. Always main session. Never force.
 3. Agree the exact PR text with the user.
 4. Ask separate explicit confirmation to push, then `git push origin <branch>`.
    No origin → report and skip. Rejected → report the divergence; never force.
-5. `gh pr create` against the confirmed base; report the URL.
+5. Open the PR/MR on the remote's forge (see Forge); report the URL.
+
+## Forge
+
+Detect the forge from `git remote get-url origin` and use its CLI. If no CLI
+is available or authenticated, fall back to the forge's new-PR/MR web URL and
+report it for manual creation — never skip silently. Exact flags per the
+installed CLI (`--help`).
+
+| Remote host | CLI | Create |
+|---|---|---|
+| github.com | gh | `gh pr create --base <base> --title … --body …` |
+| gitlab.* | glab | `glab mr create --target-branch <base> --title … --description …` |
+| else (Bitbucket, Gitea, self-hosted) | native CLI if present, else web URL | compare/new-PR URL from remote + branch + base |
+
+Self-hosted forges: match the hostname pattern; when unsure, use the web URL
+fallback. The PR body template and slop pass apply regardless of forge.
 
 ## PR body template
 
@@ -62,5 +79,5 @@ Before creating the PR, sweep the draft body:
 ## Clean up
 
 When ship finishes its pass (not stopped early), delete `./.plan.md`.
-Report pushed repos, commit ranges, and PR URLs. Return control to task; a
+Report pushed repos, commit ranges, and PR/MR URLs. Return control to task; a
 direct user is offered a retrospective of the session.

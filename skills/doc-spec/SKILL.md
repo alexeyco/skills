@@ -1,6 +1,6 @@
 ---
 name: doc-spec
-description: Use when the user wants to create or update a capability specification as a behavior contract.
+description: Use when the user wants to create or update a capability specification as a behavior contract. Trigger on requests for a spec, behavior contract, or requirements with scenarios.
 ---
 
 # Write a capability specification

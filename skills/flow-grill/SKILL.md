@@ -1,6 +1,6 @@
 ---
 name: flow-grill
-description: Use when the user has a task or plan and wants it sharpened, completed, and approved before execution.
+description: Use when the user has a task or plan and wants it sharpened, completed, and approved before execution. Trigger on "grill me", "sharpen/refine this plan", or a draft plan that needs approval.
 ---
 
 # Grill a plan
@@ -28,6 +28,22 @@ flow-execute, flow-check, and flow-ship read this exact shape:
 Umbrella runs add `repo: <path>` per task and optional `deps: <ids>` for
 cross-repo ordering. No per-task branches, tests, or models: checks live in
 Checks, the branch is plan-wide, models are the orchestrator's call.
+
+A filled single-repo example:
+
+    # Plan: rate-limit-auth
+    Status: approved
+    branch: feat/rate-limit
+
+    ## Checks
+    - c1: pytest tests/test_rate_limit.py — limiter behaves per spec
+
+    ## Tasks
+    ### t1: token bucket
+    files: middleware.py, config.py
+    checks: c1
+    brief: Add a Redis token bucket, 60 req/min per user; 429 over limit.
+      No change to the existing auth happy path.
 
 ## Facts vs decisions
 
