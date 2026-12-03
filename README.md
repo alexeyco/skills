@@ -26,6 +26,10 @@ requires the [herdr-cli](https://github.com/herdrdev/herdr).
 - [doc-architecture](skills/doc-architecture/SKILL.md) — arc42 architecture document with C4 diagrams.
 - [doc-runbook](skills/doc-runbook/SKILL.md) — service runbook from code: configuration, launch, operations.
 
+### Project setup
+
+- [scaffold-from](skills/scaffold-from/SKILL.md) — new project scaffold from a reference repo: agreed artifacts, optional app stub, no reference traces.
+
 ## How they fit together
 
 `task` decides the rigor and delegates; the flow skills do the work in a fixed
