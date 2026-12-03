@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0
+
+### Added
+
+- `scaffold-from` skill: prepares a new project's scaffold from a reference
+  repository. Interviews the user about stack and artifacts, generates only
+  the agreed set, verifies the app stub by running it, and greps the result
+  for reference traces.
+
 ## 0.3.1
 
 ### Changed
