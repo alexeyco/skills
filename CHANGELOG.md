@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0
+
+### Added
+
+- CI checks: skills CLI discovery, Prettier formatting, and the 80-column
+  Markdown width.
+- An AGENTS.md convention: run `npx skills add . --list` after editing any
+  `SKILL.md` — the frontmatter is load-bearing.
+
 ## 0.5.0
 
 ### Removed
