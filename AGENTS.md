@@ -1,8 +1,8 @@
 # skills
 
-Repo guide for AI agents working on this project.
-Human-facing docs: [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md),
-and [CHANGELOG.md](CHANGELOG.md).
+Repo guide for AI agents working on this project. Human-facing docs:
+[README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), and
+[CHANGELOG.md](CHANGELOG.md).
 
 ## Conventions
 
@@ -14,7 +14,8 @@ and [CHANGELOG.md](CHANGELOG.md).
 - Changelog entries include only reviewed tracked changes. Exclude untracked
   files and obtain approval for the change set, entry text, and version before
   writing.
-- Never stage, commit, or push unless the user explicitly asks and approves the specific action.
+- Never stage, commit, or push unless the user explicitly asks and approves the
+  specific action.
 
 ## Repository contents
 
