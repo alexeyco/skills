@@ -9,6 +9,8 @@ Repo guide for AI agents working on this project. Human-facing docs:
 - Keep repository documentation in English and describe only verified behavior.
 - `skills/<skill-id>/SKILL.md` is the source of truth for each workflow. Keep
   its YAML frontmatter (`name`, `description`) valid for the skills CLI.
+- The frontmatter is load-bearing: after editing any `SKILL.md`, run
+  `npx skills add . --list` and confirm every skill is listed.
 - Skills are distributed with `npx skills add alexeyco/skills`; keep them
   harness-agnostic and free of plugin or command infrastructure.
 - Changelog entries include only reviewed tracked changes. Exclude untracked
