@@ -1,13 +1,36 @@
 # Changelog
 
+## 0.5.0
+
+### Removed
+
+- The `task`, `flow-grill`, `flow-execute`, `flow-check`, and `flow-ship`
+  orchestration skills.
+
+### Changed
+
+- Merged `doc-spec`, `doc-architecture`, and `doc-runbook` into one `docs`
+  skill: architecture documents, runbooks, and specifications as un-numbered
+  wiki files under a table-of-contents index, each section assessed for
+  necessity before it is written, and drift checks offered across the set.
+- Formatted every Markdown file with Prettier, hard-wrapped at 80 columns.
+
+### Added
+
+- The `artifacts` skill: interview-driven creation and maintenance of
+  `README.md`, `CONTRIBUTING.md`, and `CHANGELOG.md`, plus a pinned `Makefile`
+  format, from house-style reference files.
+- A `Makefile` with `help`, `format`, and `format-check` targets that run
+  Prettier.
+
 ## 0.4.0
 
 ### Added
 
 - `scaffold-from` skill: prepares a new project's scaffold from a reference
-  repository. Interviews the user about stack and artifacts, generates only
-  the agreed set, verifies the app stub by running it, and greps the result
-  for reference traces.
+  repository. Interviews the user about stack and artifacts, generates only the
+  agreed set, verifies the app stub by running it, and greps the result for
+  reference traces.
 
 ## 0.3.1
 
@@ -20,23 +43,22 @@
 
 ### Changed
 
-- Umbrella execution handles two shapes: a root repo with gitignored
-  sub-repos, or a set of sibling repos. The repo the orchestrator session
-  lives in executes in the main session; every other repo gets one herdr
-  agent. Run workspaces are labeled `<run-id>/<repo>` to group them in the
-  sidebar.
+- Umbrella execution handles two shapes: a root repo with gitignored sub-repos,
+  or a set of sibling repos. The repo the orchestrator session lives in executes
+  in the main session; every other repo gets one herdr agent. Run workspaces are
+  labeled `<run-id>/<repo>` to group them in the sidebar.
 - `flow-grill` adds a filled plan example; skill descriptions carry explicit
   trigger phrases.
-- `flow-ship` opens a PR/MR on any forge: GitHub (`gh`), GitLab (`glab`), with
-  a web-URL fallback for Bitbucket, Gitea, and self-hosted remotes.
+- `flow-ship` opens a PR/MR on any forge: GitHub (`gh`), GitLab (`glab`), with a
+  web-URL fallback for Bitbucket, Gitea, and self-hosted remotes.
 
 ### Fixed
 
 - Restored the `HERDR_ENV=1` gate for umbrella execute and check.
 - `doc-architecture` references are one level deep: c4 pointers live only in
   SKILL.md's diagram map.
-- Hard gates carry a one-line rationale; session terminology unified to
-  "main session".
+- Hard gates carry a one-line rationale; session terminology unified to "main
+  session".
 
 ## 0.2.0
 
@@ -61,9 +83,9 @@
 
 ### Added
 
-- Initial release of the skill family: `task` and `crosstask` orchestrators,
-  the `flow-grill`, `flow-execute`, `flow-complete`, `flow-review`,
-  `flow-ship`, and `flow-reflect` flow skills, and the `doc-spec`,
-  `doc-architecture`, and `doc-runbook` documentation skills.
+- Initial release of the skill family: `task` and `crosstask` orchestrators, the
+  `flow-grill`, `flow-execute`, `flow-complete`, `flow-review`, `flow-ship`, and
+  `flow-reflect` flow skills, and the `doc-spec`, `doc-architecture`, and
+  `doc-runbook` documentation skills.
 - Repository documentation: `README.md` with install and skill overview,
   `CONTRIBUTING.md`, and `AGENTS.md` guide for contributors and agents.

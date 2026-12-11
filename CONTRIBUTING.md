@@ -1,6 +1,7 @@
 # Contributing
 
-Contributions should reflect the files and behavior that currently exist. Keep documentation claims grounded in the repository's current contents.
+Contributions should reflect the files and behavior that currently exist. Keep
+documentation claims grounded in the repository's current contents.
 
 ## Proposing a change
 
@@ -10,18 +11,20 @@ Contributions should reflect the files and behavior that currently exist. Keep d
 
 ## Branch naming
 
-Use `feat/<kebab-desc>`, `fix/<kebab-desc>`, or `chore/<kebab-desc>` for branch names.
+Use `feat/<kebab-desc>`, `fix/<kebab-desc>`, or `chore/<kebab-desc>` for branch
+names.
 
 ## Commit messages
 
-Write commit messages in the past tense, describing what was done:
-"Added the flow-reflect skill", not "Add flow-reflect skill". Keep the
-subject on one line under 72 characters; explain the reason in the body.
+Write commit messages in the past tense, describing what was done: "Added the
+flow-reflect skill", not "Add flow-reflect skill". Keep the subject on one line
+under 72 characters; do not write a description body — the subject is the whole
+message.
 
 ## Validation
 
-The repository contains only Markdown skills and documentation. Verify that
-the skills CLI discovers every skill from the repository root:
+The repository contains only Markdown skills and documentation. Verify that the
+skills CLI discovers every skill from the repository root:
 
 ```sh
 npx skills add . --list
