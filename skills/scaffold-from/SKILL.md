@@ -43,15 +43,16 @@ answers.
 
 Artifacts:
 
-- Always: `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `.gitignore`,
-  `.agentignore` — written for the new project's agreed stack, artifacts, and
-  commands, never copied text. The `README.md`, `CONTRIBUTING.md`,
-  `CHANGELOG.md`, and `Makefile` formats live in the `artifacts` skill.
+- Always: `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `.prettierrc`,
+  `.gitignore`, `.agentignore` — written for the new project's agreed stack,
+  artifacts, and commands, never copied text. The formats live in the
+  `artifacts` skill; every document follows the `docs` skill's `style.md`.
 - By agreement: `CHANGELOG.md` (Keep a Changelog, start at Unreleased),
-  application stub, `docs/` (content agreed), CI (`.github` or the platform's
+  application stub, `docs/` (content agreed: specs, glossary, architecture,
+  runbook in the `docs` skill's formats), CI (`.github` or the platform's
   analog: pull-request checks and a tag release, as the reference has them), a
-  PR template, a Dependabot config, `Makefile`, `LICENSE` (ask the license and
-  copyright holder; never assume).
+  PR template (`.github/PULL_REQUEST_TEMPLATE.md`), a Dependabot config,
+  `Makefile`, `LICENSE` (ask the license and copyright holder; never assume).
 - Anything else valuable found in the reference: propose dynamically; do not
   work from a fixed list.
 

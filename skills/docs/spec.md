@@ -5,14 +5,18 @@ can change without changing externally visible behavior, it does not belong
 here. No internal class/function names, no library choices, no step-by-step
 implementation.
 
-## When to add
-
-A capability whose externally visible behavior needs pinning as a contract. The
-repository layout does not decide: a standalone service or library exposes
-capabilities directly; inside a monorepository or umbrella, each service or
-library does. The container itself is not a capability and gets no spec.
+**Output files:** `docs/spec/README.md` and `docs/spec/NN-<capability>.md`.
 
 ## Structure
+
+`docs/spec/README.md` is the index: one line on what the set specifies, a link
+to the glossary, a numbered list of the capabilities in file order with a
+one-line description each, and an `## Out of Scope` list of what the set
+deliberately does not cover.
+
+A capability file is two digits, a hyphen, and the kebab-case capability name.
+Numbers keep their order: a new capability takes the next number, a renamed file
+keeps its number.
 
     # <Capability>
 
@@ -39,7 +43,7 @@ library does. The container itself is not a capability and gets no spec.
 
     ## Out of Scope
     <optional — omit the section when nothing is excluded>
-    - <adjacent thing explicitly NOT covered>
+    - <adjacent thing explicitly NOT covered by this capability>
 
 ## Workflow
 
@@ -49,8 +53,7 @@ Migration) / RENAMED (FROM/TO). Before presenting, prove the spec
 implementation-free: run the repository's spec check when it has one, and
 re-read every requirement asking whether a different implementation could
 satisfy it unchanged; move any algorithm, function name, or library out of the
-spec and into the change that implements it. Present the spec or delta for
-approval before writing.
+spec and into the change that implements it.
 
 ## Rules
 
@@ -62,3 +65,6 @@ approval before writing.
   THEN. Each scenario is a potential test case.
 - Exact values live in Global Constraints and requirement text, not "reasonable
   defaults".
+- Terms come from `docs/glossary.md` (`glossary.md`).
+- A state machine or a flow across three or more parts gets a Mermaid diagram
+  (`style.md`); the scenarios beside it keep the outcomes.

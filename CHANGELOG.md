@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.8.0
+
+### Added
+
+- A shared `style.md` in the `docs` skill: entry lists instead of tables,
+  Mermaid as the only diagram format, and 80-column Markdown for every document.
+- A glossary format in the `docs` skill: `docs/glossary.md` with alphabetical
+  entry lists and subheadings that grow with the term count.
+- The `AGENTS.md`, pull request template, and `.prettierrc` formats in the
+  `artifacts` skill.
+
+### Changed
+
+- Moved the glossary out of the architecture document into one
+  `docs/glossary.md` for every repository type.
+- Laid specifications out as `docs/spec/NN-<capability>.md` with a `README.md`
+  index.
+- Replaced the tables in the architecture and runbook guides with entry lists
+  and diagrams; configuration variables and health endpoints are entry lists
+  too.
+- Widened branch naming to six types: `feat`, `fix`, `docs`, `refactor`, `test`,
+  and `chore`.
+- Added `format`, `format-check`, and `check` targets to the Makefile format and
+  a `check` target to this repository's Makefile.
+- Consolidated the rules for when to add, minimum size, and approval into
+  `docs/SKILL.md`; a refresh now lists deviations from the format and aligns
+  them after one confirmation.
+- Restructured this repository's `AGENTS.md` to the new format.
+
+### Removed
+
+- The `architecture/glossary.md` guide.
+
 ## 0.7.0
 
 ### Added

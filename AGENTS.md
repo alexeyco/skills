@@ -1,27 +1,31 @@
 # skills
 
-Repo guide for AI agents working on this project. Human-facing docs:
-[README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), and
-[CHANGELOG.md](CHANGELOG.md).
+Skills for coding agents, each a Markdown workflow in
+`skills/<skill-id>/SKILL.md`. Human-facing docs: [README.md](README.md),
+[CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and
+[LICENSE](LICENSE).
 
-## Conventions
+## Working in this repository
 
 - Keep repository documentation in English and describe only verified behavior.
 - `skills/<skill-id>/SKILL.md` is the source of truth for each workflow. Keep
   its YAML frontmatter (`name`, `description`) valid for the skills CLI.
-- The frontmatter is load-bearing: after editing any `SKILL.md`, run
-  `npx skills add . --list` and confirm every skill is listed.
+- Every skill file follows the skills' own standards: the presentation rules in
+  `skills/docs/style.md` and the formats in `skills/artifacts/`.
 - Skills are distributed with `npx skills add alexeyco/skills`; keep them
   harness-agnostic and free of plugin or command infrastructure.
 - Changelog entries include only reviewed tracked changes. Exclude untracked
   files and obtain approval for the change set, entry text, and version before
   writing.
+
+## Checks
+
+- The frontmatter is load-bearing: after editing any `SKILL.md`, run
+  `npx skills add . --list` and confirm every skill is listed.
+- `make check` runs the skills CLI discovery with `make format-check`; CI adds a
+  check that every Markdown line fits 80 characters.
+
+## Git boundaries
+
 - Never stage, commit, or push unless the user explicitly asks and approves the
   specific action.
-
-## Repository contents
-
-- Workflow skills live in `skills/<skill-id>/SKILL.md`.
-- `CONTRIBUTING.md` describes contribution expectations.
-- `CHANGELOG.md` records approved tracked changes by version.
-- `LICENSE` contains the MIT License.

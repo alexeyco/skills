@@ -9,8 +9,9 @@ Purpose: measurable quality scenarios that §1 goals become testable.
 
 ## Requirements
 
-- A quality tree (or flat grouped list) covering the §1 goals plus any
-  operational qualities discovered while writing §5–§8.
+- A quality tree — a nested list, quality attribute then scenario entries
+  (`style.md`) — covering the §1 goals plus any operational qualities discovered
+  while writing §5–§8.
 - Each requirement as a scenario: stimulus → artifact → response, with numbers.
   "When a p95 request exceeds 300 ms (stimulus) at the api container (artifact),
   the caller degrades to cache within 1 s (response)".

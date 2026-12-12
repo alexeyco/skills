@@ -16,8 +16,8 @@ doesn't reinvent or contradict them.
   feature flags, async messaging conventions, UI/frontend layering if any.
 - Each concept: the rule, where it is enforced (middleware, base class, lint
   rule, platform), and a pointer to the code or config that proves it.
-- Show at least one small diagram or table per concept when the mechanism spans
-  containers (e.g. how a trace id crosses three services).
+- A concept whose mechanism spans containers gets a small Mermaid diagram
+  (`style.md`), e.g. how a trace id crosses three services.
 
 ## Tips
 

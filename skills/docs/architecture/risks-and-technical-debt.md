@@ -10,8 +10,9 @@ honest section.
 
 ## Requirements
 
-- Ranked table: risk/debt, impact if unaddressed, likelihood, mitigation or
-  accepted-cost statement, owner.
+- A ranked list of entries (`style.md`), most consequential first: the risk in
+  bold, then impact if unaddressed, likelihood, mitigation or accepted-cost
+  statement, and owner.
 - Include the three usual classes: single points of failure (person, service,
   vendor), dependency aging (EOL runtimes, unmaintained libs), and accumulated
   debt named in other sections (§5 boxes nobody dares to touch, §8

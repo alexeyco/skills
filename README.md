@@ -9,10 +9,11 @@ portable across coding agents and installed with the
 ## Skills
 
 - [docs](skills/docs/SKILL.md) — project documentation: architecture document
-  (arc42 + C4), service runbook, capability specification. Asks which
+  (arc42 + C4), service runbook, capability specification, glossary. Asks which
   documentation a project needs and suggests what it does not.
 - [artifacts](skills/artifacts/SKILL.md) — entry documents: README.md,
-  CONTRIBUTING.md, CHANGELOG.md in house-style formats.
+  CONTRIBUTING.md, AGENTS.md, CHANGELOG.md in house-style formats, plus the
+  Makefile, .prettierrc, and pull request template.
 - [scaffold-from](skills/scaffold-from/SKILL.md) — new project scaffold from a
   reference repo: agreed artifacts, optional app stub, no reference traces.
 
@@ -36,7 +37,8 @@ npx skills add alexeyco/skills --list
 
 Markdown files are formatted with the [Prettier](https://prettier.io) CLI from
 `PATH`. Run `make format` to rewrite the Markdown files or `make format-check`
-to verify them. Prose is hard-wrapped at 80 columns.
+to verify them. Prose is hard-wrapped at 80 columns. `make check` runs the local
+gates: skill discovery and the formatting check.
 
 See [AGENTS.md](AGENTS.md) for the repository map and guidance for contributors
 and agents.

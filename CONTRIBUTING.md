@@ -11,8 +11,8 @@ documentation claims grounded in the repository's current contents.
 
 ## Branch naming
 
-Use `feat/<kebab-desc>`, `fix/<kebab-desc>`, or `chore/<kebab-desc>` for branch
-names.
+Use `type/<kebab-desc>` for branch names, with a type of `feat`, `fix`, `docs`,
+`refactor`, `test`, or `chore`.
 
 ## Commit messages
 
@@ -23,11 +23,12 @@ message.
 
 ## Validation
 
-The repository contains only Markdown skills and documentation. Verify that the
-skills CLI discovers every skill from the repository root:
+The repository contains only Markdown skills and documentation. Run `make check`
+before opening a pull request: it discovers every skill through the skills CLI
+and verifies the Markdown formatting.
 
 ```sh
-npx skills add . --list
+make check
 ```
 
 Each `skills/<skill-id>/SKILL.md` must keep valid YAML frontmatter with `name`

@@ -24,6 +24,18 @@ help: ## Show available targets
 .PHONY: target
 target: ## One-line description shown by help
 	command $(FLAGS) ...
+
+# Requires the prettier CLI (3.x) on PATH; settings come from .prettierrc.
+.PHONY: format
+format: ## Rewrite every Markdown file with Prettier
+	prettier --write "**/*.md"
+
+.PHONY: format-check
+format-check: ## Verify Markdown formatting without changing files
+	prettier --check "**/*.md"
+
+.PHONY: check
+check: target format-check ## Run every gate: target, Markdown formatting
 ```
 
 ## Rules
@@ -36,3 +48,7 @@ target: ## One-line description shown by help
 - Shared flags live in one variable at the top; targets reference it.
 - Recipes are tab-indented, one command per line.
 - Lines wrap at 80 columns, comments included.
+- `format` and `format-check` are present wherever Markdown exists
+  (`prettierrc.md`).
+- `check` lists every gate the repository has as prerequisites and is the one
+  command CONTRIBUTING, AGENTS.md, and the PR template name.

@@ -7,9 +7,10 @@ incidents, the calendar.
 
 ## Requirements
 
-- One entry per recurring task: certificate/secret rotation, dependency and
-  runtime upgrades, database maintenance (vacuum, archival, compaction),
-  capacity scaling, backup verification.
+- One entry per recurring task, taken from the calendars, cron jobs, and
+  rotation policies visible in the repo or platform: certificate/secret
+  rotation, dependency and runtime upgrades, database maintenance (vacuum,
+  archival, compaction), capacity scaling, backup verification.
 - Each entry: cadence ("quarterly", "when the alert fires"), the exact steps or
   the automation that performs them, and how to verify the task succeeded.
 - If a task is automated, document the automation's location and the human
@@ -19,8 +20,6 @@ incidents, the calendar.
 
 ## Tips
 
-- Derive the list from calendars, cron jobs, and rotation policies you can
-  actually see in the repo or platform; don't invent chores.
 - Backup entries are worthless without a restore drill; if nobody has restored
   in the retention window, that is the entry's first line.
 - State the blast radius of skipping the task ("cert expires 2027-01-13, auth

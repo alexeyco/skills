@@ -9,14 +9,13 @@ what protocol, with what data.
 
 ## Requirements
 
-- A context table listing every interface: partner (person or system),
-  input/output data, protocol/format, direction. One row per edge in the
-  diagram; no diagram edge without a row and vice versa.
+- The Context diagram is the interface list: every interface the code reveals is
+  an edge, and nothing else is.
+- Under the diagram, one entry per external person or system (`style.md`): its
+  purpose and the data that crosses the boundary.
 - Distinguish business context (domain partners) from technical context
   (infrastructure: auth, registry, mail, observability backends) — separate
   diagrams or clearly separated lanes.
-- Every external system gets a one-line purpose; otherwise readers cannot judge
-  whether an edge is core or incidental.
 
 ## Diagram: System Context (C4 level 1) — always
 
@@ -27,7 +26,7 @@ The system as one box: people and external systems it directly talks to.
   boundary; nothing else — no containers, no databases you own.
 - Each edge: direction + purpose + protocol/format, e.g.
   `Customer --> System: places orders (HTTPS)`.
-- Render as Mermaid `flowchart`; keep the element count under ~12.
+- Render as a Mermaid `flowchart` (`style.md`).
 
 Tips:
 
@@ -39,8 +38,8 @@ Tips:
 - If you feel the urge to split the box, you are drawing level 2 — wrong
   diagram.
 - Group by audience when edges crowd: customers on one side, back office and
-  integrations on the other; more than ~12 elements means split business and
-  technical, or per channel.
+  integrations on the other; a diagram past the size limit of `style.md` splits
+  business and technical, or per channel.
 
 ## Diagram: System Landscape — when several systems interact
 

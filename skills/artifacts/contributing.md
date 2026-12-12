@@ -10,11 +10,12 @@ solo repository whose conventions already live in `AGENTS.md` does not need it.
 ## Structure
 
 - Proposing a change: what to explain — purpose and scope.
-- Branch naming: `feat/<kebab-desc>`, `fix/<kebab-desc>`, `chore/<kebab-desc>`.
+- Branch naming: `type/<kebab-desc>` with a type of `feat`, `fix`, `docs`,
+  `refactor`, `test`, or `chore`.
 - Commit messages: past tense, subject under 72 characters, no description body
   — the subject is the whole message.
-- Validation: the exact commands a change must pass, or an explicit statement
-  that none is configured.
+- Validation: the exact commands a change must pass — `make check` when the
+  Makefile has it — or an explicit statement that none is configured.
 
 ## Rules
 
