@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0
+
+### Added
+
+- A verification step in the `docs` skill: before a spec is presented, the
+  author proves it implementation-free by running the repository's spec check
+  and re-reading every requirement as an outcome a different implementation
+  could satisfy.
+
 ## 0.6.0
 
 ### Added

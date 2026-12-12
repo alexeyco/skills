@@ -45,8 +45,12 @@ library does. The container itself is not a capability and gets no spec.
 
 New capability: write the full spec. Existing capability: write a delta — ADDED
 / MODIFIED (full updated requirement block) / REMOVED (with Reason and
-Migration) / RENAMED (FROM/TO). Present the spec or delta for approval before
-writing.
+Migration) / RENAMED (FROM/TO). Before presenting, prove the spec
+implementation-free: run the repository's spec check when it has one, and
+re-read every requirement asking whether a different implementation could
+satisfy it unchanged; move any algorithm, function name, or library out of the
+spec and into the change that implements it. Present the spec or delta for
+approval before writing.
 
 ## Rules
 
