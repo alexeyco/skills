@@ -44,7 +44,7 @@ a recommendation not to write it: state the reason instead of offering the type.
 1. Read the reference file for the type and `style.md`.
 2. Follow the reference file's workflow: read the code, mark unknowns, never
    invent.
-3. Present the full document for approval before writing files.
+3. Write the files.
 
 ## Refresh an existing document
 
@@ -58,4 +58,4 @@ a recommendation not to write it: state the reason instead of offering the type.
    needs the user's approval.
 5. Check the other documents of this skill for drift against the code and offer
    to update them.
-6. Present the delta for approval before writing files.
+6. Write the delta.

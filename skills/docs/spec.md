@@ -5,18 +5,18 @@ can change without changing externally visible behavior, it does not belong
 here. No internal class/function names, no library choices, no step-by-step
 implementation.
 
-**Output files:** `docs/spec/README.md` and `docs/spec/NN-<capability>.md`.
+**Output files:** `docs/spec/index.md` and `docs/spec/<capability>.md`.
 
 ## Structure
 
-`docs/spec/README.md` is the index: one line on what the set specifies, a link
-to the glossary, a numbered list of the capabilities in file order with a
-one-line description each, and an `## Out of Scope` list of what the set
-deliberately does not cover.
+`docs/spec/index.md` is the index: one line on what the set specifies, a link to
+the glossary, a list of the capabilities in reading order with a one-line
+description each, and an `## Out of Scope` list of what the set deliberately
+does not cover.
 
-A capability file is two digits, a hyphen, and the kebab-case capability name.
-Numbers keep their order: a new capability takes the next number, a renamed file
-keeps its number.
+A capability file is the kebab-case capability name, `<capability>.md`. Nothing
+in the set is numbered: the index gives the order, so a new capability renumbers
+nothing and a renamed file keeps its neighbors' links.
 
     # <Capability>
 

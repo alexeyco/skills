@@ -51,8 +51,8 @@ skill.
    the README pointing at its targets, contributor conventions live in
    CONTRIBUTING, agent constraints and repository gotchas live in AGENTS.md,
    release history lives in the CHANGELOG. Reference, never restate.
-6. Present each document for approval before writing it; for CHANGELOG entries
-   the approval covers the version, the change set, and the entry text.
+6. CHANGELOG entries are approved before they are written: the version, the
+   change set, and the entry text.
 
 ## Existing document
 
