@@ -18,8 +18,6 @@ Purpose: symptom → diagnosis → action, usable mid-incident.
 
 ## Tips
 
-- Write entries from real incident timelines; an imagined failure mode is noise
-  that dilutes the list.
 - If diagnosis needs more than one command, that's a finding: add a script or
   query and link it.
 - Mark temporary fixes explicitly ("mitigate, not resolve — root cause tracked

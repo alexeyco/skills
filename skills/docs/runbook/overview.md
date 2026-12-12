@@ -18,7 +18,3 @@ Purpose: the five lines an on-call reader needs before touching anything.
 
 - Write for a reader at 3 a.m. who has never seen this service: no in-jokes, no
   "as you know".
-- Derive every line from code or manifests (Dockerfile, deploy specs, health
-  config); cite the source file for non-obvious values.
-- If the owner or SLO is unknown, mark it unknown — a guessed contact is worse
-  than none.

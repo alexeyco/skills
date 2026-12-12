@@ -3,11 +3,7 @@
 Long-lived documentation for a system of many parts: the arc42 section set as
 un-numbered files; each C4 diagram lives in the section it documents.
 
-## When to add
-
-A monorepository or an umbrella repository — several services or components
-whose structure and decisions are worth recording. A single service or library
-does not need one.
+**Output files:** `docs/architecture/index.md` plus one file per section.
 
 ## Structure
 
@@ -28,27 +24,24 @@ One file per arc42 section, un-numbered, named as below.
 - Architectural Decisions — `architectural-decisions.md`
 - Quality Requirements — `quality-requirements.md`
 - Risks and Technical Debt — `risks-and-technical-debt.md`
-- Glossary — `glossary.md`
+- Glossary — `docs/glossary.md` in the `glossary.md` format; §12 links to it and
+  repeats nothing
 
-Every guide in `architecture/` opens with its own When to add: write a section
-only when its criterion holds. An omitted section is a decision, not a gap — the
-index never links it. Numbered arc42 headings keep their canonical § numbers;
-file order comes from the index.
+Numbered arc42 headings keep their canonical § numbers; file order comes from
+the index.
 
 ## Workflow
 
 1. Read the codebase first: config, manifests, entrypoints, clients. Fill
    sections from evidence; mark unknowns rather than invent, and record each
    unknown as a Risks entry.
-2. Assess every section separately against its When to add; write only the
-   sections the system needs.
-3. For each written section, open its guide in `architecture/`, follow its
-   Requirements, apply its Tips; the guide includes its own diagrams.
-4. Present the full document for approval before writing any file.
+2. Assess every section separately against its When to add in `architecture/`;
+   write only the sections the system needs. An omitted section is a decision,
+   not a gap — the index never links it.
+3. For each written section, follow its guide in `architecture/`.
 
 ## Rules
 
-- Write the minimum the system needs: every file earns its place.
-- Order comes from the index table of contents, not from file names.
-- A diagram lives in the section it documents; a table and its diagram stay in
-  one file.
+- A diagram lives in the section it documents.
+- A section is done when every Requirement in its guide is met; an unmet one is
+  a Risks entry.

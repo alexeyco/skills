@@ -12,7 +12,7 @@ per environment.
 
 - One diagram per environment that differs materially (dev, staging, prod, and
   any regional/on-prem variant); near-identical environments share a diagram
-  with a delta table.
+  with a delta list.
 - Redundancy and failover live here, never in the container diagram: replicas,
   availability zones, leader election, external LB.
 - Prose covers the mapping rules: how a container in §5 becomes a deployment
@@ -39,6 +39,5 @@ Tips:
   its placement, version, and network boundary shown.
 - Dev/prod asymmetries stated in prose under the diagram, not silently omitted;
   a quiet prod-only picture is an incident waiting to happen.
-- Secrets and connection strings: reference by name only, never by value.
 - Re-render or re-check counts on every infra PR; a deployment diagram is a
   snapshot with an expiry date.

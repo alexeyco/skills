@@ -9,9 +9,9 @@ Purpose: the decision record trail — what was decided, why, what it cost.
 
 ## Requirements
 
-- A table of all accepted ADRs: id, title, status (accepted / superseded /
-  deprecated), date, link. Full ADR text lives in `docs/adr/`, not here; this
-  section is the index.
+- A list of every ADR as an entry (`style.md`), in number order: the linked
+  title in bold, then status (accepted / superseded / deprecated) and date. Full
+  ADR text lives in `docs/adr/`; this section is the index.
 - If `docs/adr/` does not exist, seed it: one file `NNNN-<slug>.md` per decision
   with Context / Decision / Status / Consequences, and link from here.
 - Superseded decisions stay listed with a pointer to the superseder — readers

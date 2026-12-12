@@ -17,8 +17,6 @@ Purpose: a stranger boots the service on their machine in one sitting.
 
 ## Tips
 
-- Verify the steps yourself before publishing — a runbook section is a test you
-  ran, not instructions you believe.
 - Prefer one canonical start command (make/just task) over three variants;
   document the raw command underneath as the escape hatch.
 - State the reset procedure: how to wipe local state (volumes, db, caches) and

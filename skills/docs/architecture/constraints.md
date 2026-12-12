@@ -13,15 +13,14 @@ don't re-litigate them.
 - Group constraints: technical (language, runtime, infra, browsers),
   organizational (team, process, release cadence), contractual and regulatory
   (licences, data residency, SLAs), and standards the system must follow.
-- Every constraint states its source: policy document, contract clause,
-  dependency version, team decision. No unsourced "we always use X".
+- Every constraint states its source with a pointer: policy document, contract
+  clause, dependency version, `file:line`, team decision. No unsourced "we
+  always use X".
 - Mark hard vs soft: hard = violation blocks shipping; soft = deviation needs a
   decision recorded in §9.
 
 ## Tips
 
-- Capture constraints as facts with evidence (`file:line`, link, version), not
-  preferences — preferences belong in §4 or §9.
 - A constraint nobody can name a source for is usually a rumor; verify or drop
   it.
 - Include negative constraints ("no server-side sessions", "must run on-prem") —
