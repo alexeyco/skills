@@ -18,8 +18,8 @@ FLAGS := <shared flags>
 
 .PHONY: help
 help: ## Show available targets
-	@awk 'BEGIN { FS = "## " } /^[a-zA-Z0-9_-]+: ##/ \
-	{ sub(/: *$$/, "", $$1); printf "  %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
+	@awk 'BEGIN { FS = "## " } /^[a-zA-Z0-9_-]+:.* ##/ \
+	{ sub(/:.*/, "", $$1); printf "  %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
 .PHONY: target
 target: ## One-line description shown by help
@@ -44,7 +44,9 @@ check: target format-check ## Run every gate: target, Markdown formatting
 - A `.PHONY: <target>` line sits directly above every target.
 - `target: ## description` — everything after `## ` is the help line.
 - The help recipe is the awk line above, copied verbatim: it parses the `## `
-  comments and prints target and description in two columns.
+  comments and prints target and description in two columns. Targets with
+  prerequisites (`check: target format-check ## …`) are listed too: the recipe
+  strips everything from the first `:`.
 - Shared flags live in one variable at the top; targets reference it.
 - Recipes are tab-indented, one command per line.
 - Lines wrap at 80 columns, comments included.

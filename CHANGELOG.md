@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.8.0
+## [0.8.0] - 2026-12-13
 
 ### Added
 
@@ -15,8 +15,10 @@
 
 - Moved the glossary out of the architecture document into one
   `docs/glossary.md` for every repository type.
-- Laid specifications out as `docs/spec/NN-<capability>.md` with a `README.md`
-  index.
+- Laid specifications out as `docs/spec/<capability>.md` with an `index.md`
+  index; nothing in the set is numbered.
+- Changelog release headings carry the release date:
+  `## [<version>] - <YYYY-MM-DD>`, taken from the release commit.
 - Replaced the tables in the architecture and runbook guides with entry lists
   and diagrams; configuration variables and health endpoints are entry lists
   too.
@@ -32,8 +34,11 @@
 ### Removed
 
 - The `architecture/glossary.md` guide.
+- The step that presented every document for approval before writing it, in the
+  `docs` and `artifacts` skills. Documents are written, then reported; CHANGELOG
+  entries keep their approval.
 
-## 0.7.0
+## [0.7.0] - 2026-12-12
 
 ### Added
 
@@ -42,7 +47,7 @@
   and re-reading every requirement as an outcome a different implementation
   could satisfy.
 
-## 0.6.0
+## [0.6.0] - 2026-12-12
 
 ### Added
 
@@ -51,7 +56,7 @@
 - An AGENTS.md convention: run `npx skills add . --list` after editing any
   `SKILL.md` — the frontmatter is load-bearing.
 
-## 0.5.0
+## [0.5.0] - 2026-12-11
 
 ### Removed
 
@@ -74,7 +79,7 @@
 - A `Makefile` with `help`, `format`, and `format-check` targets that run
   Prettier.
 
-## 0.4.0
+## [0.4.0] - 2026-12-03
 
 ### Added
 
@@ -83,14 +88,14 @@
   agreed set, verifies the app stub by running it, and greps the result for
   reference traces.
 
-## 0.3.1
+## [0.3.1] - 2026-11-28
 
 ### Changed
 
 - Dropped the per-task commit hash from the `flow-ship` PR summary template;
   bullets are now `<id>: <title>`.
 
-## 0.3.0
+## [0.3.0] - 2026-11-28
 
 ### Changed
 
@@ -111,7 +116,7 @@
 - Hard gates carry a one-line rationale; session terminology unified to "main
   session".
 
-## 0.2.0
+## [0.2.0] - 2026-11-28
 
 ### Changed
 
@@ -130,7 +135,7 @@
 - `crosstask` (folded into `task`), `flow-complete`, `flow-review`, and
   `flow-reflect`.
 
-## 0.1.0
+## [0.1.0] - 2026-11-28
 
 ### Added
 

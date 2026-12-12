@@ -22,8 +22,9 @@ Skills for coding agents, each a Markdown workflow in
 
 - The frontmatter is load-bearing: after editing any `SKILL.md`, run
   `npx skills add . --list` and confirm every skill is listed.
-- `make check` runs the skills CLI discovery with `make format-check`; CI adds a
-  check that every Markdown line fits 80 characters.
+- Run `make check` before reporting a change as verified. It runs
+  `make format-check` and the skills CLI discovery; CI runs the same commands
+  and adds a check that every Markdown line fits 80 characters.
 
 ## Git boundaries
 
