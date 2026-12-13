@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.1] - 2026-12-13
+
+### Fixed
+
+- Replaced the runbook guidance that cited support tickets as sources with
+  pointer citations: a link or id plus a one-sentence paraphrase, never the raw
+  third-party text.
+
 ## [0.8.0] - 2026-12-13
 
 ### Added
