@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.9.0] - 2026-12-13
+
+### Added
+
+- A `roast-me` skill: the grilling interview asked through the harness's
+  interactive question tool, with options and a marked recommendation, each
+  question on its own, and a typed answer outranking the options. The README
+  explains why it differs from Matt Pocock's `grilling`.
+
+### Changed
+
+- Reworded the `scaffold-from` guidance into positive instructions.
+
 ## [0.8.1] - 2026-12-13
 
 ### Fixed
