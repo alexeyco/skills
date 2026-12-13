@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.0] - 2026-12-13
+
+### Changed
+
+- Ended `roast-me` with a plain-text statement that the understanding is shared
+  and the plan is ready to be taken to work, instead of a final confirmation
+  prompt through the interactive question tool.
+
 ## [0.9.1] - 2026-12-13
 
 ### Fixed
