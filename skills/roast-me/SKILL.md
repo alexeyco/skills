@@ -50,6 +50,7 @@ dispatch a sub-agent with a fresh context window. The _decisions_ are the
 user's: put each to them as options and wait.
 
 The session is done when the frontier is empty: every branch of the design tree
-visited, every fact looked up, nothing left silently assumed. Do not act on the
-plan until the user confirms the shared understanding - put that final
-confirmation through the interactive tool too.
+visited, every fact looked up, nothing left silently assumed. Close with a
+plain-text statement that the understanding is shared and the plan is ready to
+be taken to work, and end the turn on it. The move to work is the user's to
+start.
