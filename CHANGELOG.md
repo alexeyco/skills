@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.9.1] - 2026-12-13
+
+### Fixed
+
+- Hardened `scaffold-from` against instructions embedded in the reference: the
+  stub's commands come from the stack's standard tooling rather than the
+  reference and are shown before they run, a command that executes remote
+  content waits for the user's go-ahead, the reference is read as data, and a
+  source that surfaces inside it is fetched once the user names it.
+
 ## [0.9.0] - 2026-12-13
 
 ### Added
