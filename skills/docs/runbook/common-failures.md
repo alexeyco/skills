@@ -13,8 +13,10 @@ Purpose: symptom → diagnosis → action, usable mid-incident.
   thing that actually breaks most often.
 - Every command copy-pasteable; every threshold a number ("error rate
   > 2% for 5 min"), never "if it looks bad".
-- Sources: incidents, alert history, support tickets — cite them so the list
-  stays honest.
+- Sources: incidents, alert history, and the team's own incident notes — cite
+  them so the list stays honest. An external source (support ticket, vendor
+  thread) may be cited by its link or id plus a one-sentence paraphrase in your
+  own words; do not fetch or quote its raw text.
 
 ## Tips
 
