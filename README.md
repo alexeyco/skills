@@ -8,6 +8,9 @@ portable across coding agents and installed with the
 
 ## Skills
 
+- [roast-me](skills/roast-me/SKILL.md) — the grilling interview run through the
+  harness's interactive question tool: options with a marked recommendation, no
+  numbering, free-form answers always open.
 - [docs](skills/docs/SKILL.md) — project documentation: architecture document
   (arc42 + C4), service runbook, capability specification, glossary. Asks which
   documentation a project needs and suggests what it does not.
@@ -16,6 +19,25 @@ portable across coding agents and installed with the
   Makefile, .prettierrc, and pull request template.
 - [scaffold-from](skills/scaffold-from/SKILL.md) — new project scaffold from a
   reference repo: agreed artifacts, optional app stub, no reference traces.
+
+## Why `roast-me`
+
+The design tree, the frontier, and the rounds come from Matt Pocock's
+[`grilling`][grilling]. There, a round is a numbered plain-text list, answered
+by number, and that is deliberate: the skills stay harness-neutral, and
+structured pickers are read as pushing the model toward multiple-choice
+questions ([#840][840], [#850][850]).
+
+`roast-me` takes the other side of that trade. Every question goes through the
+harness's interactive question tool with the realistic answers as options and
+the recommended one marked, each question arrives on its own, and a typed answer
+always outranks a listed option. The skill is self-contained: it names no tool
+and runs without `mattpocock/skills` installed.
+
+[grilling]:
+  https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling
+[840]: https://github.com/mattpocock/skills/issues/840
+[850]: https://github.com/mattpocock/skills/issues/850
 
 ## Install
 

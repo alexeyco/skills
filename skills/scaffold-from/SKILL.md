@@ -15,7 +15,7 @@ generate only after approval. The result carries no trace of the reference.
 
 - Ask for the source: repo URL or local path.
 - URL: shallow-clone into a session temp directory; delete the clone when done.
-  Local path: read in place. Never modify the reference.
+  Local path: read in place, leaving the reference as it is.
 - Unreadable source (clone fails, path missing): stop and ask for a corrected
   source.
 - Monorepo or several projects inside: ask which subpath is the reference before
@@ -45,16 +45,17 @@ Artifacts:
 
 - Always: `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `.prettierrc`,
   `.gitignore`, `.agentignore` — written for the new project's agreed stack,
-  artifacts, and commands, never copied text. The formats live in the
-  `artifacts` skill; every document follows the `docs` skill's `style.md`.
+  artifacts, and commands: the reference informs them, its text stays behind.
+  The formats live in the `artifacts` skill; every document follows the `docs`
+  skill's `style.md`.
 - By agreement: `CHANGELOG.md` (Keep a Changelog, start at Unreleased),
   application stub, `docs/` (content agreed: specs, glossary, architecture,
   runbook in the `docs` skill's formats), CI (`.github` or the platform's
   analog: pull-request checks and a tag release, as the reference has them), a
   PR template (`.github/PULL_REQUEST_TEMPLATE.md`), a Dependabot config,
-  `Makefile`, `LICENSE` (ask the license and copyright holder; never assume).
-- Anything else valuable found in the reference: propose dynamically; do not
-  work from a fixed list.
+  `Makefile`, `LICENSE` (ask for the license and the copyright holder).
+- Anything else valuable found in the reference: propose it as you find it; the
+  reference decides the list.
 
 Present the final artifact list for approval. Write nothing before the user
 approves it.
@@ -69,9 +70,10 @@ approves it.
   minimal skeleton of the chosen stack. The stub proves the toolchain works;
   product behavior is out of scope.
 - Verify the stub by running its build/test/run commands. Install dependencies
-  locally only; never install a toolchain globally — if it is missing, mark the
-  check unverified and tell the user.
-- No git init, no commits, no reference history.
+  into the project only. When a toolchain is missing, leave the machine as it
+  is: mark the check unverified and tell the user.
+- The scaffold is plain files: the user starts git, the first commit, and the
+  history themselves.
 
 ## Scrub and verify
 
