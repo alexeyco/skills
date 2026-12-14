@@ -16,13 +16,14 @@ digits before letters):
 - **Cell** — One unit of table content with an alignment, a span, and text.
 ```
 
-Subheadings grow with the count, one level each time a threshold is crossed;
-terms stay alphabetical inside every group.
+A large glossary is grouped by meaning, not by letters. Terms stay alphabetical
+inside every group and subgroup.
 
-- Up to 30 terms: no subheadings.
-- Above 30: `##` groups by first letter, three letters each — `## A–C`,
-  `## D–F`, `## G–I` … — an empty range omitted.
-- Above 150: `###` groups by the first two letters inside each range.
+- Up to 30 terms: one flat alphabetical list, no subheadings.
+- Above 30: `##` groups by topic — `## Structure`, `## Formatting`,
+  `## Editing`. A title names the topic, not a letter range.
+- A group that grows splits into subgroups, one heading level deeper each time:
+  `###`, then `####`.
 
 ## Workflow
 
