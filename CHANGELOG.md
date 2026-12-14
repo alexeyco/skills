@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.0] - 2026-12-14
+
+### Changed
+
+- The `docs` skill groups large glossaries by meaning — topic groups that split
+  into subgroups as they grow — instead of first-letter ranges; terms stay
+  alphabetical inside every group.
+
 ## [0.10.0] - 2026-12-13
 
 ### Changed
